@@ -1,0 +1,44 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
+
+# logs and run output
+*.log
+logs/
+
+# secrets and local environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+
+# databases and dumps
+*.sqlite
+*.sqlite3
+*.db
+*.db3
+*.dump
+
+# Python caches and virtualenvs
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# build output, packages and archives
+node_modules/
+dist/
+build/
+*.egg-info/
+*.deb
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
